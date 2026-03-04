@@ -1,0 +1,21 @@
+﻿<Application x:Class="StudentManagement.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:StudentManagement.ViewModels"
+             xmlns:views="clr-namespace:StudentManagement.Views">
+
+    <Application.Resources>
+
+        <!-- Home View -->
+        <DataTemplate DataType="{x:Type vm:HomeStudentViewModel}">
+            <views:HomeStudentView />
+        </DataTemplate>
+
+        <!-- Add View -->
+        <DataTemplate DataType="{x:Type vm:AddStudentViewModel}">
+            <views:AddStudentView />
+        </DataTemplate>
+
+    </Application.Resources>
+
+</Application>
